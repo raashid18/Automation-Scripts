@@ -30,31 +30,6 @@ The scripts are developed primarily using **Python and Bash** and integrate with
 | CI/CD | Jenkins, GitHub |
 | GitOps | Argo CD |
 
-## Repository Structure
-
-```text
-ai-powered-devops-platform/
-│
-├── kubernetes/
-│   ├── k8s_aiops.py
-│   ├── pod_health_check.py
-│   └── deployment_monitor.py
-│
-├── aws/
-│   └── aws_automation.py
-│
-├── docker/
-│   └── docker_cleanup.sh
-│
-├── scripts/
-│   └── common_automation.sh
-│
-├── requirements.txt
-└── README.md
-```
-
-*The structure above is illustrative. Update it as scripts are added.*
-
 ## Featured Automation Tool
 
 ### Kubernetes AI Diagnostic Tool (`k8s_aiops.py`)
